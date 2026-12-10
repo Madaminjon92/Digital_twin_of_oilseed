@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Control-oriented heat and mass transfer model of a multi-stage oilseed roasting kettle: code and results"
+type: software
+authors:
+  - family-names: Yuldashev
+    given-names: Madaminjon
+    affiliation: "Fergana State Technical University"
+    email: yuldashevmadaminjon92@gmail.com
+  - family-names: Kabulov
+    given-names: Nozimjon
+    affiliation: "Kokand University, Andijan Branch"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
+keywords:
+  - digital twin
+  - reduced-order model
+  - oilseed roasting
+  - heat and mass transfer
+  - Sobol sensitivity
+  - model predictive control
+preferred-citation:
+  type: conference-paper
+  title: "A control-oriented heat and mass transfer model of a multi-stage oilseed roasting kettle: two-zone reduction and global sensitivity analysis"
+  authors:
+    - family-names: Yuldashev
+      given-names: Madaminjon
+    - family-names: Kabulov
+      given-names: Nozimjon
+  conference:
+    name: "EULiST Global Conference 2027"
+  year: 2027
